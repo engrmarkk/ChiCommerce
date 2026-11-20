@@ -6,3 +6,4 @@ __pycache__
 .idea
 .gitignore
 node_modules
+config.bat
